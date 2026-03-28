@@ -1,0 +1,23 @@
+{
+  "name": "actions-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Phoenix-Noah0806/Actions-Demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Phoenix-Noah0806/Actions-Demo/issues"
+  },
+  "homepage": "https://github.com/Phoenix-Noah0806/Actions-Demo#readme",
+  "devDependencies": {
+    "jest": "^30.3.0"
+  }
+}
