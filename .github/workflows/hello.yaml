@@ -1,17 +1,19 @@
- name: Hello World
+name: Hello World
 
- on:
-   push:
-     branches: [main]
+on:
+  push:
+    branches: [main]
 
-  jobs:
-      say-hello:
-        runs-on:windows-latest
+jobs:
+  say-hello:
+    runs-on: windows-latest
 
-        steps:
-          -name:Print a message
-           run:echo Hello from github actions
-           -name:Show the date
-            run:echo today is %DATE%
-            -name:Show the time folder we are in
-            run:cd
+    steps:
+      - name: Print a message
+        run: echo "Hello from GitHub Actions"
+
+      - name: Show the date
+        run: Get-Date -Format "yyyy-MM-dd"
+
+      - name: Show the current folder
+        run: pwd
